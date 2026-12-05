@@ -114,6 +114,144 @@
 
     <div class="app">
 
+        <!-- beranda -->
+        <section class="screen" id="beranda" aria-label="Beranda">
+            <main class="home-main">
+                <header class="home-header">
+                    <div class="avatar" aria-hidden="true">G</div>
+                    <div class="grow">
+                        <div class="home-header__date">Rabu, 14.30</div>
+                        <h1>Selamat sore, Genta</h1>
+                    </div>
+                    <button class="icon-btn" aria-label="Notifikasi">
+                        <svg class="icon" width="22" height="22">
+                            <use href="#i-bell" />
+                        </svg>
+                    </button>
+                </header>
+
+                <section class="suggestion" aria-label="Saran sesuai konteks">
+                    <div class="suggestion__text">
+                        <svg class="icon" width="22" height="22" aria-hidden="true">
+                            <use href="#i-clock" />
+                        </svg>
+                        <p>Biasanya kamu ngoding di jam ini. Mulai <b>Mode Fokus</b> 50 menit dengan pop punk
+                            instrumental?</p>
+                    </div>
+                    <div class="suggestion__actions">
+                        <a class="btn btn--primary" href="#fokus">Mulai Mode Fokus</a>
+                        <button class="btn btn--outline" id="btn-nanti">Nanti</button>
+                    </div>
+                </section>
+
+                <section class="section" aria-labelledby="h-lanjut">
+                    <h2 id="h-lanjut">Lanjutkan</h2>
+                    <div class="continue-card">
+                        <div class="cover" aria-hidden="true">POP<br>PUNK</div>
+                        <div class="grow continue-card__info">
+                            <div class="continue-card__title">Pop Punk 2000-an</div>
+                            <div class="continue-card__meta">Playlist · lagu ke-12 dari 64</div>
+                            <div class="progress" aria-hidden="true">
+                                <div class="progress__bar" style="width:19%"></div>
+                            </div>
+                        </div>
+                        <button class="play-btn" aria-label="Putar Pop Punk 2000-an">
+                            <svg class="icon" width="20" height="20">
+                                <use href="#i-play" />
+                            </svg>
+                        </button>
+                    </div>
+                </section>
+
+                <section class="section pinned" aria-labelledby="h-pin">
+                    <div class="section-head">
+                        <h2 id="h-pin">Disematkan</h2>
+                        <button class="link-btn">Atur</button>
+                    </div>
+                    <div class="pinned-grid">
+                        <div class="pinned-item">
+                            <div class="cover" style="background:#5038A0" aria-hidden="true">
+                                <svg class="icon" width="22" height="22">
+                                    <use href="#i-heart" />
+                                </svg>
+                            </div>
+                            <span>Lagu Disukai</span>
+                        </div>
+                        <div class="pinned-item">
+                            <div class="cover" style="background:#1E8A4C" aria-hidden="true">
+                                <svg class="icon" width="24" height="24">
+                                    <use href="#i-ball" />
+                                </svg>
+                            </div>
+                            <span>Matchday Anthems</span>
+                        </div>
+                        <div class="pinned-item">
+                            <div class="cover" style="background:#F59B23" aria-hidden="true"></div>
+                            <span>Pop Punk Lokal</span>
+                        </div>
+                        <div class="pinned-item">
+                            <div class="cover" style="background:#0D72EA" aria-hidden="true"></div>
+                            <span>Podcast Bola Mingguan</span>
+                        </div>
+                    </div>
+                </section>
+
+                <a class="matchday-strip" href="#matchday" aria-label="Buka Mode Matchday, kick-off 19.30">
+                    <svg class="icon" width="24" height="24" aria-hidden="true">
+                        <use href="#i-ball" />
+                    </svg>
+                    <div class="grow">
+                        <div class="matchday-strip__title">Matchday malam ini · 19.30</div>
+                        <div class="matchday-strip__sub">Siapkan playlist pemanasan</div>
+                    </div>
+                    <svg class="icon" width="20" height="20" aria-hidden="true">
+                        <use href="#i-chevron-right" />
+                    </svg>
+                </a>
+
+                <section class="section" aria-labelledby="h-mood">
+                    <h2 id="h-mood">Lagi merasa apa?</h2>
+                    <div class="chip-row">
+                        <a class="chip" href="#mood" data-mood="Semangat">Semangat</a>
+                        <a class="chip" href="#mood" data-mood="Galau">Galau</a>
+                        <a class="chip" href="#mood" data-mood="Capek">Capek</a>
+                        <a class="chip" href="#mood" aria-label="Pilih mood lainnya">Lainnya</a>
+                    </div>
+                </section>
+            </main>
+
+            <div class="mini-player">
+                <div class="cover" aria-hidden="true"></div>
+                <div class="grow">
+                    <div class="mini-player__title">All the Small Things</div>
+                    <div class="mini-player__artist">blink-182</div>
+                </div>
+                <button class="icon-btn js-play-toggle" aria-label="Jeda">
+                    <svg class="icon" width="22" height="22">
+                        <use href="#i-pause" />
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="bottom-nav" aria-label="Navigasi utama">
+                <a class="bottom-nav__item" href="#beranda" aria-current="page"><svg class="icon" width="24" height="24"
+                        aria-hidden="true">
+                        <use href="#i-house" />
+                    </svg>Beranda</a>
+                <button class="bottom-nav__item" type="button" aria-disabled="true"
+                    title="Screen Cari belum dibuat di prototype"><svg class="icon" width="24" height="24"
+                        aria-hidden="true">
+                        <use href="#i-search" />
+                    </svg>Cari</button>
+                <a class="bottom-nav__item" href="#koleksi"><svg class="icon" width="24" height="24" aria-hidden="true">
+                        <use href="#i-library" />
+                    </svg>Koleksi</a>
+                <a class="bottom-nav__item" href="#mood"><svg class="icon" width="24" height="24" aria-hidden="true">
+                        <use href="#i-smile" />
+                    </svg>Mood</a>
+            </nav>
+        </section>
+
     </div>
 
     <script src="js/app.js"></script>

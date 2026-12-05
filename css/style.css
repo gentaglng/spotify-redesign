@@ -115,11 +115,6 @@ input:focus-visible {
     fill: currentColor;
 }
 
-.icon--fill {
-    fill: currentColor;
-    stroke: none;
-}
-
 /* frame */
 .app {
     width: 390px;
@@ -305,6 +300,271 @@ input:focus-visible {
     font-size: 13px;
     line-height: 1.4;
     color: var(--text-2);
+    display: flex;
+    gap: 8px;
+}
+
+/* mini player dan nav bawah */
+.mini-player {
+    position: absolute;
+    left: 8px;
+    right: 8px;
+    bottom: 76px;
+    height: 56px;
+    border-radius: 10px;
+    background: #4A1F33;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 8px;
+}
+
+.mini-player .cover {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+    background: #E8115B;
+}
+
+.mini-player__title {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.mini-player__artist {
+    font-size: 13px;
+    color: #F0D9E2;
+}
+
+.bottom-nav {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 68px;
+    background: var(--bg-nav);
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.bottom-nav__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    font-size: 12px;
+    color: var(--text-2);
+}
+
+.bottom-nav__item[aria-current="page"] {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.bottom-nav__item[aria-disabled="true"] {
+    cursor: not-allowed;
+}
+
+/* beranda */
+.home-main {
+    padding: 16px var(--margin) 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.home-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    background: var(--green);
+    color: var(--on-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.home-header__date {
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.home-header h1 {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.home-header .icon-btn {
+    border-radius: 22px;
+    background: var(--surface-1);
+}
+
+.suggestion {
+    background: #1F2A22;
+    border: 1px solid #2E4A36;
+    border-radius: 16px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.suggestion__text {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.suggestion__text .icon {
+    margin-top: 1px;
+    color: var(--green);
+}
+
+.suggestion__text p {
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.suggestion__actions {
+    display: flex;
+    gap: 8px;
+}
+
+.suggestion__actions .btn--primary {
+    flex-grow: 1;
+}
+
+.continue-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--surface-1);
+    border-radius: 12px;
+    padding: 10px;
+}
+
+.continue-card .cover {
+    width: 64px;
+    height: 64px;
+    background: #E8115B;
+    align-items: flex-end;
+    justify-content: flex-start;
+    padding: 6px;
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.continue-card__info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.continue-card__title {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.continue-card__meta {
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.progress {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--track);
+}
+
+.progress__bar {
+    height: 4px;
+    border-radius: 2px;
+    background: var(--green);
+}
+
+.pinned {
+    gap: 4px;
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-head .link-btn {
+    height: var(--touch);
+    padding: 0 4px;
+    color: var(--green);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.pinned-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--gap);
+}
+
+.pinned-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 52px;
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--surface-1);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pinned-item .cover {
+    width: 52px;
+    height: 52px;
+    border-radius: 0;
+    color: #FFFFFF;
+}
+
+.matchday-strip {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    height: 58px;
+    padding: 0 12px;
+    border-radius: 12px;
+    background: #10261A;
+    border: 1px solid #1E8A4C;
+}
+
+.matchday-strip>.icon:first-child {
+    color: var(--green);
+}
+
+.matchday-strip__title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.matchday-strip__sub {
+    font-size: 13px;
+    color: var(--text-2);
+}
+
+.matchday-strip>.icon:last-child {
+    color: var(--text-2);
+}
+
+.chip-row {
     display: flex;
     gap: 8px;
 }
