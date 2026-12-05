@@ -1139,3 +1139,36 @@ input:focus-visible {
     line-height: 1.4;
     color: var(--text-2);
 }
+
+/* layar kecil */
+.home-main,
+.library-main {
+    height: 100%;
+    overflow-y: auto;
+    padding-bottom: 148px;
+}
+
+.screen--stack.is-active {
+    overflow-y: auto;
+}
+
+.chip-row,
+.filter-row {
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.chip,
+.filter-chip {
+    flex-shrink: 0;
+}
+
+.home-main>*,
+.library-main>*,
+.screen--stack>* {
+    flex-shrink: 0;
+}
+
+.screen--stack>.spacer {
+    flex-shrink: 1;
+}

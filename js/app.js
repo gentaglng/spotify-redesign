@@ -172,3 +172,16 @@ singleSelect(document.getElementById('result-options'), (v) => {
     document.getElementById('result-title').textContent = mix.title;
     document.getElementById('result-desc').textContent = mix.desc;
 });
+
+// lain-lain
+document.querySelectorAll('.js-play-toggle').forEach((btn) => {
+    btn.addEventListener('click', () => {
+        const playing = btn.getAttribute('aria-label') === 'Jeda';
+        btn.setAttribute('aria-label', playing ? 'Putar' : 'Jeda');
+        btn.querySelector('use').setAttribute('href', playing ? '#i-play' : '#i-pause');
+    });
+});
+
+document.getElementById('btn-nanti').addEventListener('click', () => {
+    document.querySelector('.suggestion').hidden = true;
+});
