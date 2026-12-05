@@ -112,9 +112,7 @@ input:focus-visible {
 /* ikon */
 .icon {
     flex-shrink: 0;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 2;
+    fill: currentColor;
 }
 
 .icon--fill {
@@ -159,4 +157,154 @@ input:focus-visible {
     display: flex;
     flex-direction: column;
     padding: 20px var(--margin) 24px;
+}
+
+/* komponen */
+.row {
+    display: flex;
+    align-items: center;
+}
+
+.grow {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.spacer {
+    flex-grow: 1;
+}
+
+.muted {
+    color: var(--text-2);
+}
+
+.page-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.page-header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    flex-grow: 1;
+}
+
+.icon-btn {
+    width: var(--touch);
+    height: var(--touch);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.text-link {
+    height: var(--touch);
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: var(--text-2);
+}
+
+.play-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 24px;
+    background: var(--green);
+    color: var(--on-green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.btn {
+    height: var(--touch);
+    border-radius: 22px;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn--primary {
+    background: var(--green);
+    color: var(--on-green);
+    font-weight: 700;
+}
+
+.btn--outline {
+    border: 1px solid var(--border-outline);
+    padding: 0 18px;
+}
+
+.btn-cta {
+    height: 52px;
+    border-radius: 26px;
+    background: var(--green);
+    color: var(--on-green);
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.chip {
+    height: var(--touch);
+    padding: 0 14px;
+    border-radius: 22px;
+    background: var(--surface-2);
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.toggle-pill {
+    height: var(--touch);
+    border-radius: 22px;
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.toggle-pill[aria-pressed="true"] {
+    background: var(--text);
+    color: var(--on-green);
+}
+
+.cover {
+    border-radius: 8px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.section h2 {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.eyebrow {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    color: var(--green);
+}
+
+.privacy-note {
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--text-2);
+    display: flex;
+    gap: 8px;
 }
