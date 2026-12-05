@@ -136,3 +136,39 @@ jedaBtn.addEventListener('click', () => {
     paused = !paused;
     jedaBtn.textContent = paused ? 'Lanjutkan' : 'Jeda sesi';
 });
+
+// matchday
+const tabs = document.querySelectorAll('[role="tab"]');
+
+function selectTab(tab) {
+    tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+}
+
+tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => selectTab(tab));
+    // panah kiri/kanan buat pindah tab
+    tab.addEventListener('keydown', (e) => {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+        const next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+        selectTab(next);
+        next.focus();
+    });
+});
+
+const resultMix = {
+    Menang: { bg: '#1E5A34', title: 'Victory Lap', desc: 'Pop punk bertempo cepat untuk merayakan kemenangan.' },
+    Seri: { bg: '#3A3A1E', title: 'Masih Ada Laga Berikutnya', desc: 'Campuran lagu santai dan anthem untuk hasil yang belum memuaskan.' },
+    Kalah: { bg: '#2A2550', title: 'Bangkit Lagi', desc: 'Dimulai dari lagu pelan, lalu temponya naik perlahan sampai anthem yang membangkitkan semangat.' },
+};
+
+singleSelect(document.getElementById('result-options'), (v) => {
+    const mix = resultMix[v];
+    document.getElementById('result-mix').style.background = mix.bg;
+    document.getElementById('result-title').textContent = mix.title;
+    document.getElementById('result-desc').textContent = mix.desc;
+});

@@ -969,3 +969,173 @@ input:focus-visible {
     color: var(--text-2);
     margin-top: 2px;
 }
+
+/* matchday */
+#matchday {
+    background: var(--bg-matchday);
+    gap: 16px;
+}
+
+.tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px;
+    padding: 4px;
+    border-radius: 24px;
+    background: #16291D;
+}
+
+.tabs button {
+    height: var(--touch);
+    border-radius: 20px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.tabs button[aria-selected="true"] {
+    background: var(--green);
+    color: var(--on-green);
+}
+
+.tab-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.tab-panel[hidden] {
+    display: none;
+}
+
+.kickoff {
+    border-radius: 16px;
+    background: #14301F;
+    border: 1px solid #1E8A4C;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.kickoff .eyebrow,
+.result-mix .eyebrow {
+    font-weight: 700;
+    letter-spacing: 0.06em;
+}
+
+.kickoff__time {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+}
+
+.kickoff__sub {
+    font-size: 15px;
+    color: #D6E5DB;
+}
+
+.now-card .cover--ball {
+    width: 64px;
+    height: 64px;
+    background: #1E8A4C;
+    color: #FFFFFF;
+}
+
+.settings {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    background: #121A14;
+    border-radius: 14px;
+    padding: 4px 12px;
+}
+
+.setting {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-height: 60px;
+    cursor: pointer;
+}
+
+.setting__title {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.setting__sub {
+    font-size: 13px;
+    color: var(--text-2);
+}
+
+.setting input {
+    width: 24px;
+    height: 24px;
+    accent-color: var(--green);
+}
+
+.divider {
+    height: 1px;
+    background: #24352A;
+}
+
+.result-section {
+    gap: 10px;
+}
+
+.result-section p {
+    font-size: 14px;
+    color: var(--text-2);
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gap);
+}
+
+.result-btn {
+    height: 64px;
+    border-radius: 12px;
+    border: 2px solid #24352A;
+    background: #121A14;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.result-btn[aria-pressed="true"] {
+    border-color: var(--green);
+    background: var(--tint);
+}
+
+.result-mix {
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: background 0.2s;
+}
+
+.result-mix__title {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.result-mix__desc {
+    font-size: 14px;
+    line-height: 1.45;
+    color: #E2E2E2;
+}
+
+.result-mix .btn--primary {
+    margin-top: 6px;
+    height: 48px;
+    border-radius: 24px;
+}
+
+.footnote {
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--text-2);
+}

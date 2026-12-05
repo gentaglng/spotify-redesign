@@ -522,6 +522,97 @@
             </section>
         </section>
 
+        <!-- matchday -->
+        <section class="screen screen--stack" id="matchday" aria-label="Mode Matchday">
+            <header class="page-header">
+                <a class="icon-btn" href="#beranda" aria-label="Kembali ke Beranda">
+                    <svg class="icon" width="22" height="22" aria-hidden="true">
+                        <use href="#i-chevron-left" />
+                    </svg>
+                </a>
+                <h1>Mode Matchday</h1>
+            </header>
+
+            <div class="tabs" role="tablist" aria-label="Waktu pertandingan">
+                <button role="tab" id="tab-sebelum" aria-selected="true" aria-controls="panel-sebelum">Sebelum
+                    laga</button>
+                <button role="tab" id="tab-setelah" aria-selected="false" aria-controls="panel-setelah"
+                    tabindex="-1">Setelah laga</button>
+            </div>
+
+            <!-- sebelum laga -->
+            <div class="tab-panel" role="tabpanel" id="panel-sebelum" aria-labelledby="tab-sebelum">
+                <section class="kickoff" aria-label="Info pertandingan">
+                    <div class="eyebrow">MALAM INI</div>
+                    <div class="kickoff__time">Kick-off 19.30</div>
+                    <div class="kickoff__sub">5 jam 0 menit lagi · dari jadwal yang kamu simpan</div>
+                </section>
+
+                <section class="now-card" aria-label="Playlist pemanasan">
+                    <div class="cover cover--ball" aria-hidden="true">
+                        <svg class="icon" width="34" height="34">
+                            <use href="#i-ball" />
+                        </svg>
+                    </div>
+                    <div class="grow">
+                        <div class="now-card__title">Pemanasan Matchday</div>
+                        <div class="now-card__meta">Pop punk anthem buat sing-along · 45 menit</div>
+                    </div>
+                    <button class="play-btn" aria-label="Putar Pemanasan Matchday">
+                        <svg class="icon" width="20" height="20">
+                            <use href="#i-play" />
+                        </svg>
+                    </button>
+                </section>
+
+                <section class="settings" aria-label="Pengaturan saat laga">
+                    <label class="setting">
+                        <div class="grow">
+                            <div class="setting__title">Jeda musik saat kick-off</div>
+                            <div class="setting__sub">Lanjut otomatis saat jeda babak</div>
+                        </div>
+                        <input type="checkbox" checked>
+                    </label>
+                    <div class="divider" aria-hidden="true"></div>
+                    <label class="setting">
+                        <div class="grow">
+                            <div class="setting__title">Ingatkan 30 menit sebelumnya</div>
+                            <div class="setting__sub">Satu notifikasi, tidak lebih</div>
+                        </div>
+                        <input type="checkbox" checked>
+                    </label>
+                </section>
+            </div>
+
+            <!-- setelah laga -->
+            <div class="tab-panel" role="tabpanel" id="panel-setelah" aria-labelledby="tab-setelah" hidden>
+                <section class="section result-section" aria-labelledby="q-hasil">
+                    <h2 id="q-hasil">Bagaimana hasil tim kamu?</h2>
+                    <p>Cukup pilih, musik menyesuaikan perasaanmu.</p>
+                    <div class="result-grid" id="result-options">
+                        <button class="result-btn" data-value="Menang" style="--tint:#1E5A34"
+                            aria-pressed="false">Menang</button>
+                        <button class="result-btn" data-value="Seri" style="--tint:#3A3A1E"
+                            aria-pressed="false">Seri</button>
+                        <button class="result-btn" data-value="Kalah" style="--tint:#2A2550"
+                            aria-pressed="true">Kalah</button>
+                    </div>
+                </section>
+
+                <section class="result-mix" id="result-mix" aria-live="polite" style="background:#2A2550">
+                    <div class="eyebrow">MIX SETELAH LAGA</div>
+                    <div class="result-mix__title" id="result-title">Bangkit Lagi</div>
+                    <p class="result-mix__desc" id="result-desc">Dimulai dari lagu pelan, lalu temponya naik perlahan
+                        sampai anthem yang membangkitkan semangat.</p>
+                    <button class="btn btn--primary">Putar mix ini</button>
+                </section>
+            </div>
+
+            <div class="spacer"></div>
+            <p class="footnote">Mode Matchday muncul hanya untuk jadwal pertandingan yang kamu simpan sendiri, dan bisa
+                dimatikan di Pengaturan.</p>
+        </section>
+
     </div>
 
     <script src="js/app.js"></script>
