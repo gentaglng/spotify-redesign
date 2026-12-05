@@ -13,7 +13,7 @@ Paling nyaman dibuka di ponsel. Kalau dibuka di laptop, tampilannya berupa frame
 | Screen | Link langsung | Isi |
 |---|---|---|
 | Beranda | [#beranda](https://gentaglng.github.io/spotify-redesign/#beranda) | Saran sesuai jam dan kebiasaan, lanjutkan putar, item yang disematkan, pintasan Matchday dan mood |
-| Koleksi | [#koleksi](https://gentaglng.github.io/spotify-redesign/#koleksi) | Pencarian di koleksi, filter, grup otomatis, hapus dengan geser dan tombol Urungkan |
+| Koleksi | [#koleksi](https://gentaglng.github.io/spotify-redesign/#koleksi) | Kolom pencarian koleksi (tampilan), filter, grup otomatis, hapus dengan geser dan tombol Urungkan |
 | Mood & Konteks | [#mood](https://gentaglng.github.io/spotify-redesign/#mood) | Pilih mood, aktivitas, dan durasi, lalu mix menyesuaikan |
 | Mode Fokus | [#fokus](https://gentaglng.github.io/spotify-redesign/#fokus) | Timer sesi, musik instrumental, notifikasi ditahan sampai sesi selesai |
 | Mode Matchday | [#matchday](https://gentaglng.github.io/spotify-redesign/#matchday) | Playlist pemanasan sebelum laga, mix setelah laga sesuai hasil pertandingan |
