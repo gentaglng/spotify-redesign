@@ -106,3 +106,33 @@ document.querySelectorAll('.chip[data-mood]').forEach((chip) => {
         if (btn) btn.click();
     });
 });
+
+// fokus
+const SESSION = 50 * 60; // detik
+const CIRCLE = 722; // keliling lingkaran r=115
+let remaining = 32 * 60 + 14;
+let paused = false;
+
+const timerEl = document.getElementById('timer');
+const ringEl = document.getElementById('ring');
+const jedaBtn = document.getElementById('btn-jeda');
+
+function renderTimer() {
+    const m = String(Math.floor(remaining / 60)).padStart(2, '0');
+    const s = String(remaining % 60).padStart(2, '0');
+    timerEl.textContent = `${m}:${s}`;
+    ringEl.style.strokeDashoffset = CIRCLE * (1 - remaining / SESSION);
+}
+
+setInterval(() => {
+    const fokusAktif = document.getElementById('fokus').classList.contains('is-active');
+    if (!paused && fokusAktif && remaining > 0) {
+        remaining -= 1;
+        renderTimer();
+    }
+}, 1000);
+
+jedaBtn.addEventListener('click', () => {
+    paused = !paused;
+    jedaBtn.textContent = paused ? 'Lanjutkan' : 'Jeda sesi';
+});
