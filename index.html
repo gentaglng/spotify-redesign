@@ -252,6 +252,149 @@
             </nav>
         </section>
 
+        <!-- koleksi -->
+        <section class="screen" id="koleksi" aria-label="Koleksi">
+            <main class="library-main">
+                <header class="library-header">
+                    <h1>Koleksi Kamu</h1>
+                    <button class="btn btn--outline">
+                        <svg class="icon" width="18" height="18" aria-hidden="true">
+                            <use href="#i-folder-plus" />
+                        </svg>Folder baru
+                    </button>
+                </header>
+
+                <label class="search-field">
+                    <svg class="icon" width="20" height="20" aria-hidden="true">
+                        <use href="#i-search" />
+                    </svg>
+                    <span class="sr-only">Cari di koleksi</span>
+                    <input type="search" placeholder="Cari lagu, artis, atau playlist kamu">
+                </label>
+
+                <div class="filter-row" role="group" aria-label="Filter">
+                    <button class="filter-chip" aria-pressed="true">Playlist</button>
+                    <button class="filter-chip" aria-pressed="false">Album</button>
+                    <button class="filter-chip" aria-pressed="false">Artis</button>
+                    <button class="filter-chip" aria-pressed="false">Podcast</button>
+                </div>
+
+                <section class="section" aria-labelledby="h-grup">
+                    <h2 id="h-grup">Grup otomatis</h2>
+                    <div class="group-grid">
+                        <div class="group-card">
+                            <svg class="icon" width="22" height="22" style="color:#1ED760" aria-hidden="true">
+                                <use href="#i-history" />
+                            </svg>
+                            <span class="group-card__name">Sering diputar</span>
+                            <span class="group-card__meta">12 item</span>
+                        </div>
+                        <div class="group-card">
+                            <svg class="icon" width="22" height="22" style="color:#509BF5" aria-hidden="true">
+                                <use href="#i-code" />
+                            </svg>
+                            <span class="group-card__name">Untuk ngoding</span>
+                            <span class="group-card__meta">8 item</span>
+                        </div>
+                        <div class="group-card">
+                            <svg class="icon" width="22" height="22" style="color:#F59B23" aria-hidden="true">
+                                <use href="#i-download" />
+                            </svg>
+                            <span class="group-card__name">Diunduh</span>
+                            <span class="group-card__meta">5 item · 1,2 GB</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section all-items" aria-labelledby="h-semua">
+                    <div class="section-head">
+                        <h2 id="h-semua">Semua item · terakhir diputar</h2>
+                        <button class="icon-btn" aria-label="Ubah urutan">
+                            <svg class="icon" width="24" height="24">
+                                <use href="#i-sort" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="list-item">
+                        <div class="cover" style="background:#E8115B" aria-hidden="true"></div>
+                        <div class="grow">
+                            <div class="list-item__name">Pop Punk 2000-an</div>
+                            <div class="list-item__meta">Playlist · 64 lagu</div>
+                        </div>
+                        <button class="icon-btn" aria-label="Opsi lainnya untuk Pop Punk 2000-an">
+                            <svg class="icon" width="20" height="20">
+                                <use href="#i-ellipsis" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="list-item">
+                        <div class="cover" style="background:#1E8A4C" aria-hidden="true"></div>
+                        <div class="grow">
+                            <div class="list-item__name">Matchday Anthems</div>
+                            <div class="list-item__meta">Playlist · 35 lagu · diunduh</div>
+                        </div>
+                        <button class="icon-btn" aria-label="Opsi lainnya untuk Matchday Anthems">
+                            <svg class="icon" width="20" height="20">
+                                <use href="#i-ellipsis" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="list-item">
+                        <div class="cover" style="background:#0D72EA" aria-hidden="true"></div>
+                        <div class="grow">
+                            <div class="list-item__name">Podcast Bola Mingguan</div>
+                            <div class="list-item__meta">Podcast · 3 episode baru</div>
+                        </div>
+                        <button class="icon-btn" aria-label="Opsi lainnya untuk Podcast Bola Mingguan">
+                            <svg class="icon" width="20" height="20">
+                                <use href="#i-ellipsis" />
+                            </svg>
+                        </button>
+                    </div>
+
+                    <div class="swipe-row" id="swipe-row">
+                        <button class="swipe-row__delete" id="btn-hapus" aria-label="Hapus Galau Mode">
+                            <svg class="icon" width="18" height="18" aria-hidden="true">
+                                <use href="#i-trash" />
+                            </svg>Hapus
+                        </button>
+                        <div class="list-item">
+                            <div class="cover" style="background:#AF2896" aria-hidden="true"></div>
+                            <div class="grow">
+                                <div class="list-item__name">Galau Mode</div>
+                                <div class="list-item__meta">Playlist · 22 lagu</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hint">Geser ke kiri untuk menghapus, selalu bisa diurungkan.</div>
+                </section>
+            </main>
+
+            <div class="snackbar" role="status" id="snackbar">
+                <span id="snackbar-text">"Workout 2024" dihapus dari koleksi</span>
+                <button id="btn-urungkan">Urungkan</button>
+            </div>
+
+            <nav class="bottom-nav" aria-label="Navigasi utama">
+                <a class="bottom-nav__item" href="#beranda"><svg class="icon" width="24" height="24" aria-hidden="true">
+                        <use href="#i-house" />
+                    </svg>Beranda</a>
+                <button class="bottom-nav__item" type="button" aria-disabled="true"
+                    title="Screen Cari belum dibuat di prototype"><svg class="icon" width="24" height="24"
+                        aria-hidden="true">
+                        <use href="#i-search" />
+                    </svg>Cari</button>
+                <a class="bottom-nav__item" href="#koleksi" aria-current="page"><svg class="icon" width="24" height="24"
+                        aria-hidden="true">
+                        <use href="#i-library" />
+                    </svg>Koleksi</a>
+                <a class="bottom-nav__item" href="#mood"><svg class="icon" width="24" height="24" aria-hidden="true">
+                        <use href="#i-smile" />
+                    </svg>Mood</a>
+            </nav>
+        </section>
+
     </div>
 
     <script src="js/app.js"></script>
