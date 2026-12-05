@@ -776,3 +776,73 @@ input:focus-visible {
     font-size: 14px;
     font-weight: 700;
 }
+
+/* mood */
+#mood {
+    gap: 18px;
+}
+
+#mood .section h2 {
+    font-size: 17px;
+    font-weight: 600;
+}
+
+.mood-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--gap);
+}
+
+.mood-btn {
+    height: 56px;
+    border-radius: 12px;
+    border: 2px solid var(--surface-1);
+    background: var(--surface-1);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.mood-btn[aria-pressed="true"] {
+    border-color: var(--green);
+    background: var(--tint);
+}
+
+.pill-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.pill-wrap .toggle-pill {
+    padding: 0 16px;
+}
+
+.dur-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--gap);
+}
+
+.dur-grid .toggle-pill {
+    border-radius: 10px;
+}
+
+.mix-card {
+    background: var(--surface-1);
+    border-radius: 16px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.mix-card__title {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.mix-card__desc {
+    font-size: 14px;
+    line-height: 1.45;
+    color: var(--text-2);
+}

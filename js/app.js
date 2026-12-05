@@ -45,3 +45,64 @@ document.getElementById('btn-urungkan').addEventListener('click', () => {
     swipeRow.classList.add('is-closed');
     snackbar.hidden = true;
 });
+
+// mood
+// dipakai buat grup tombol yang cuma boleh pilih satu
+function singleSelect(group, onChange) {
+    const buttons = group.querySelectorAll('button');
+    buttons.forEach((btn) => {
+        btn.addEventListener('click', () => {
+            buttons.forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+            onChange(btn.dataset.value, btn);
+        });
+    });
+}
+
+const moodText = {
+    Semangat: 'pop punk tempo cepat yang penuh energi',
+    Tenang: 'versi akustik lagu-lagu pop punk favoritmu',
+    Galau: 'lagu emo dan pop punk pelan yang sesuai suasana hati, lalu temponya naik perlahan',
+    Capek: 'tempo pelan yang menenangkan',
+    Cemas: 'ambient dengan ritme stabil untuk menenangkan napas',
+    Fokus: 'instrumental tanpa lirik',
+};
+
+const actText = {
+    Ngoding: 'lanjut pop punk instrumental supaya tidak mengganggu konsentrasi',
+    Olahraga: 'tempo lagu disesuaikan dengan intensitas latihan',
+    Perjalanan: 'tombol kontrol dibuat besar agar mudah dipakai dengan satu tangan',
+    'Nonton bola': 'lalu anthem pemanasan sebelum kick-off',
+    'Mau tidur': 'volume turun bertahap lalu berhenti otomatis',
+};
+
+const moodState = { mood: 'Capek', act: 'Ngoding', dur: '50' };
+
+function updateMix() {
+    const { mood, act, dur } = moodState;
+    document.getElementById('mix-title').textContent = `${mood} · ${act} · ${dur} menit`;
+    document.getElementById('mix-desc').textContent = `Mulai dengan ${moodText[mood]}, ${actText[act]}.`;
+
+    const cta = document.getElementById('mood-cta');
+    if (act === 'Ngoding') {
+        cta.href = '#fokus';
+        cta.textContent = 'Putar & aktifkan Mode Fokus';
+    } else if (act === 'Nonton bola') {
+        cta.href = '#matchday';
+        cta.textContent = 'Putar & buka Mode Matchday';
+    } else {
+        cta.href = '#beranda';
+        cta.textContent = 'Putar mix ini';
+    }
+}
+
+singleSelect(document.getElementById('mood-options'), (v) => { moodState.mood = v; updateMix(); });
+singleSelect(document.getElementById('act-options'), (v) => { moodState.act = v; updateMix(); });
+singleSelect(document.getElementById('dur-options'), (v) => { moodState.dur = v; updateMix(); });
+
+// chip mood di beranda langsung milih mood yang sama
+document.querySelectorAll('.chip[data-mood]').forEach((chip) => {
+    chip.addEventListener('click', () => {
+        const btn = document.querySelector(`.mood-btn[data-value="${chip.dataset.mood}"]`);
+        if (btn) btn.click();
+    });
+});
